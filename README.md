@@ -93,6 +93,17 @@ The line transform.position(Vector3.forward * movement * _moveSpeed * Time.delta
 - Started laying out the environment with colliders  
 - Started coding Player.cs input for moving left/right, jumping, and kicking.  
 
+### W9
+## Activity 1:  Planning the final
+**Updated Breakdown Drawing:** [Updated Breakdown Drawing](https://docs.google.com/drawings/d/1daxP7CnPmRKzXxTnv2pYLJuWIU2sRbkGUbbG39SUqpo/edit?usp=sharing)  
+
+## Activity 2: Working on the final
+- Increased force on kicking to make kicking work
+- Created checklist prefab
+- Fixed character double jumping
+- Decorated environment
+- Implemented all of milestone 1 features
+
 ## Open-Source Assets
 
 ### W1
